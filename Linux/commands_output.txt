@@ -1,0 +1,142 @@
+================================================================================
+CSE103 Capstone — Question 1: Linux Command Outputs
+Student : Kartik Kumar | Roll No: 2601060014 | Section: C
+Captured: Fri Dec  4 10:09:55 IST 2026
+Host OS : Darwin vivans-MacBook-Air-2.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:48:06 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8142 arm64
+================================================================================
+
+>>> COMMAND 1: ls -la ~
+--------------------------------------------------------------------------------
+total 2872
+drwxr-x---@  60 vivanrajput12  staff     1920 Dec  4 09:40 .
+drwxr-xr-x    6 root           admin      192 Nov 15 14:47 ..
+-r--------    1 vivanrajput12  staff        7 Sep 13 17:12 .CFUserTextEncoding
+-rw-r--r--@   1 vivanrajput12  staff    16388 Dec  4 08:54 .DS_Store
+drwx------+  79 vivanrajput12  staff     2528 Dec  2 14:36 .Trash
+drwxr-x---@   5 vivanrajput12  staff      160 Oct  3 11:47 .android
+-rw-------@   1 vivanrajput12  staff       79 Oct  1 22:10 .bash_history
+drwxr-xr-x@   4 vivanrajput12  staff      128 Nov 15 11:05 .cache
+drwxr-xr-x@  55 vivanrajput12  staff     1760 Dec  4 09:40 .codex
+drwxr-xr-x@   4 vivanrajput12  staff      128 Sep 16 10:36 .config
+drwx------@   7 vivanrajput12  staff      224 Oct  8 13:19 .copilot
+drwxr-xr-x@  15 vivanrajput12  staff      480 Nov 18 10:48 .cursor
+drwxr-xr-x@   8 vivanrajput12  staff      256 Dec  4 09:20 .gemini
+-rw-r--r--    1 vivanrajput12  staff       90 Nov 11 19:32 .gitconfig
+drwxr-xr-x    2 vivanrajput12  staff       64 Sep 16 10:40 .kaggle
+-rw-------    1 vivanrajput12  staff       20 Nov 11 12:29 .lesshst
+drwxr-xr-x@   5 vivanrajput12  staff      160 Nov 17 21:22 .local
+drwxr-xr-x@   3 vivanrajput12  staff       96 Dec  3 12:30 .matplotlib
+drwxr-xr-x@   3 vivanrajput12  staff       96 Oct  3 11:45 .mono
+drwxr-xr-x@   5 vivanrajput12  staff      160 Nov 30 11:17 .npm
+-rw-r--r--@   1 vivanrajput12  staff       26 Sep 16 10:36 .profile
+-rw-------@   1 vivanrajput12  staff       18 Sep 30 13:35 .python_history
+drwxr-xr-x@   4 vivanrajput12  staff      128 Sep 14 13:06 .thumbnails
+drwxr-xr-x@   7 vivanrajput12  staff      224 Oct  6 11:12 .vscode
+drwxr-xr-x@   3 vivanrajput12  staff       96 Sep 13 19:10 .vscode-shared
+-rw-------@   1 vivanrajput12  staff    63198 Dec  3 12:41 .zsh_history
+drwx------   17 vivanrajput12  staff      544 Dec  3 12:41 .zsh_sessions
+-rw-r--r--@   1 vivanrajput12  staff       26 Sep 16 10:36 .zshrc
+drwx------@  13 vivanrajput12  staff      416 Nov 30 11:23 Applications
+-rw-r--r--@   1 vivanrajput12  staff  1013123 Dec  4 09:38 CS Fundamentals Capstone.pdf
+-rw-r--r--@   1 vivanrajput12  staff   228095 Nov 22 08:54 CodeWithHarry_JavaScript_Notes_DarkBlue_Ruled_v2.pdf
+drwx------@  10 vivanrajput12  staff      320 Nov 28 15:51 Desktop
+drwx------+   9 vivanrajput12  staff      288 Nov 29 18:28 Documents
+drwx------@ 208 vivanrajput12  staff     6656 Dec  4 10:07 Downloads
+drwxr-xr-x@   4 vivanrajput12  staff      128 Oct 22 14:51 Iconic-faces
+-rw-r--r--@   1 vivanrajput12  staff    70644 Dec  1 13:16 Kinetix ai .txt
+drwx------@  93 vivanrajput12  staff     2976 Nov 17 21:22 Library
+drwx------    6 vivanrajput12  staff      192 Sep 22 11:28 Movies
+drwx------+   7 vivanrajput12  staff      224 Dec  1 14:11 Music
+drwx------+   5 vivanrajput12  staff      160 Sep 13 17:21 Pictures
+drwxr-xr-x@   3 vivanrajput12  staff       96 Nov 11 13:22 Postman
+drwxr-xr-x+   4 vivanrajput12  staff      128 Sep 13 17:12 Public
+drwxr-xr-x    6 vivanrajput12  staff      192 Sep 25 11:25 Storage_Analysis
+drwxr-xr-x    4 vivanrajput12  staff      128 Nov 11 19:33 cse103_lab
+-rw-r--r--@   1 vivanrajput12  staff        0 Oct 26 11:14 hi.html
+-rw-r--r--@   1 vivanrajput12  staff        0 Sep 22 09:43 jcbajbc.html
+-rw-r--r--@   1 vivanrajput12  staff        0 Nov 17 19:17 jp.html
+drwxr-xr-x  982 vivanrajput12  staff    31424 Oct 30 18:58 pendive photos
+-rw-r--r--@   1 vivanrajput12  staff      190 Nov 26 09:34 py.py
+-rw-r--r--@   1 vivanrajput12  staff        0 Sep 28 11:19 readme.md
+-rw-r--r--@   1 vivanrajput12  staff      112 Oct 29 17:34 sum_of_two_number.py
+-rw-r--r--@   1 vivanrajput12  staff      212 Oct  2 16:53 viv.html
+-rw-r--r--@   1 vivanrajput12  staff       38 Nov  2 09:44 viv.py
+drwxr-xr-x@  11 vivanrajput12  staff      352 Oct 26 09:21 viva.css
+-rw-r--r--@   1 vivanrajput12  staff      166 Sep 17 09:59 viva.py
+-rw-r--r--@   1 vivanrajput12  staff     1314 Oct 24 11:22 vivan.html
+-rw-r--r--@   1 vivanrajput12  staff      192 Sep 22 09:43 vivan.py
+-rw-r--r--@   1 vivanrajput12  staff       79 Sep 22 09:53 vivannn.py
+drwxr-xr-x@  11 vivanrajput12  staff      352 Nov 17 15:37 waifu-grove
+-rw-r--r--@   1 vivanrajput12  staff       93 Oct  1 09:41 yp.py
+
+>>> COMMAND 2: ps aux | head -10
+--------------------------------------------------------------------------------
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_modelmanagerd    4193  40.9  2.1 491020688 354448   ??  Us   12:54PM   0:07.35 /System/Library/ExtensionKit/Extensions/TGOnDeviceInferenceProviderService.appex/Contents/MacOS/TGOnDeviceInferenceProviderService -BSServiceDomains {} -LaunchArguments eyJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6OCwic2VydmljZU5hbWUiOiJjb20uYXBwbGUudGdvbmRldmljZWluZmVyZW5jZXByb3ZpZGVyc2VydmljZSJ9
+_windowserver      409  31.1  0.8 490269168 130064   ??  Rs   Wed01PM  91:54.08 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+vivanrajput12     8440  30.5  2.2 2002642656 374704   ??  S     9:42AM   3:32.78 /Volumes/Antigravity/Antigravity.app/Contents/Frameworks/Antigravity Helper (Renderer).app/Contents/MacOS/Antigravity Helper (Renderer) --type=renderer --user-data-dir=/Users/vivanrajput12/Library/Application Support/Antigravity --standard-schemes=plugin,agy-favicon,agy-browser-stream --secure-schemes=plugin,agy-favicon,agy-browser-stream --cors-schemes=plugin --fetch-schemes=plugin --service-worker-schemes=plugin --code-cache-schemes=plugin --app-path=/Volumes/Antigravity/Antigravity.app/Contents/Resources/app.asar --enable-sandbox --disable-blink-features=AutomationControlled --lang=en-US --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=7 --launch-time-ticks=20130004782 --shared-files --field-trial-handle=1718379636,r,14753595517024563429,3666557712797802104,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,FedCm,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,7063687140314623486,3610299329123234952,4 --trace-process-track-uuid=3190708992871164437 --seatbelt-client=73
+vivanrajput12     8428  25.2  0.7 540103424 121888   ??  S     9:42AM   3:19.45 /Volumes/Antigravity/Antigravity.app/Contents/Frameworks/Antigravity Helper.app/Contents/MacOS/Antigravity Helper --type=gpu-process --user-data-dir=/Users/vivanrajput12/Library/Application Support/Antigravity --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,14753595517024563429,3666557712797802104,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma --disable-features=CalculateNativeWinOcclusion,DropInputEventsWhilePaintHolding,FedCm,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,7063687140314623486,3610299329123234952,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31
+vivanrajput12     8433   3.2  2.0 490824128 328080   ??  S     9:42AM   0:16.55 /Volumes/Antigravity/Antigravity.app/Contents/Resources/bin/language_server --standalone --override_ide_name antigravity --subclient_type hub --override_ide_version 2.36.0 --override_user_agent_name antigravity --https_server_port 0 --app_data_dir antigravity --api_server_url https://generativelanguage.googleapis.com --cloud_code_endpoint https://daily-cloudcode-pa.googleapis.com --enable_sidecars --host_bridge_url=http://127.0.0.1:62841 --read_host_bridge_token_from_stdin
+_driverkit         597   1.9  0.2 488915888  40368   ??  Ss   Wed01PM   8:00.61 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x100001038 com.apple.driver.AppleCentauriAlpha
+root               335   1.5  0.4 488947584  62976   ??  Ss   Wed01PM   2:23.81 /usr/libexec/logd
+vivanrajput12     2044   1.2  1.2 489097136 195312   ??  S    Wed02PM   0:07.69 /usr/libexec/textunderstandingd
+root               478   0.9  0.4 488952784  62640   ??  Ss   Wed01PM   5:50.16 /usr/libexec/airportd
+
+>>> COMMAND 3: df -h
+--------------------------------------------------------------------------------
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    13Gi   303Gi     5%    487k  3.2G    0%   /
+devfs            203Ki   203Ki     0Bi   100%     702     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   303Gi     1%       0  3.2G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   9.5Gi   303Gi     4%    1.1k  3.2G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi    81Mi   303Gi     1%     101  3.2G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      46  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.7Mi   528Mi     2%     864  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   133Gi   303Gi    31%    935k  3.2G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk5s1     575Mi   513Mi    59Mi    90%    1.0k  608k    0%   /Volumes/Antigravity
+
+>>> COMMAND 4: free -h (Linux equivalent via vm_stat & sysctl on macOS)
+--------------------------------------------------------------------------------
+Note: 'free' is a Linux procps utility not bundled on macOS (Darwin).
+Equivalent memory summary computed from 'sysctl hw.memsize' and 'vm_stat':
+
+                    total      used      free  buff/cache   available
+Mem:              16.00Gi   10.30Gi    0.19Gi      4.49Gi      5.70Gi
+
+--- Raw vm_stat output ---
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    12652.
+Pages active:                                 321751.
+Pages inactive:                               315724.
+Pages speculative:                              6186.
+Pages throttled:                                   0.
+Pages wired down:                             252234.
+Pages purgeable:                               16564.
+"Translation faults":                       69333321.
+Pages copy-on-write:                         1704024.
+Pages zero filled:                         626876516.
+Pages reactivated:                           6988827.
+Pages purged:                                1904817.
+File-backed pages:                            294404.
+Anonymous pages:                              349257.
+Pages stored in compressor:                   273361.
+Pages occupied by compressor:                 100455.
+Decompressions:                              3304540.
+Compressions:                                5338680.
+Pageins:                                     4567837.
+Pageouts:                                       3348.
+Swapins:                                           0.
+Swapouts:                                          0.
+Pages tagged:                                 116976.
+Pages tagged resident:                         89808.
+Pages tagged compressed:                       27168.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 3876.
+Pages tag-storage free:                          130.
+Pages tag-storage non-tag pageable:            28566.
+Pages tag-storage non-tag wired:                  88.
+Bytes of compressed tags:                    3959872.
+Tagged compressions:                          386428.
+Tagged decompressions:                        311843.
