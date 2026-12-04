@@ -1,0 +1,27 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# macOS & OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Backup archives & logs (stored outside repo, ignored if created locally)
+*.tar.gz
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
