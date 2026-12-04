@@ -1,0 +1,27 @@
+========================================================================
+  SYSTEM INFORMATION REPORT
+  Name: Kartik Kumar | Roll No: 2601060014 | Date: 2026-12-04 10:11:46 IST
+========================================================================
+
+[1] Operating System & Kernel
+    Kernel         : Darwin 27.2.0 arm64
+
+[2] CPU Information
+    CPU Model      : Apple M5
+    CPU Cores      : 10
+
+[3] Memory Usage
+    Total Memory   : 16.00Gi
+    Used Memory    : 9.57Gi
+    Available      : 6.43Gi
+
+[4] Top 3 Processes by CPU Usage
+    PID      USER              %CPU   %MEM  COMMAND
+    -------- --------------- ------ ------  ------------------------------
+    8973     root            231.1%   0.2%  XProtectRemediatorMRTv3
+    409      _windowserver    37.6%   0.7%  WindowServer
+    8428     vivanrajput12    21.3%   0.7%  Antigravity
+
+========================================================================
+Report generated successfully.
+========================================================================
